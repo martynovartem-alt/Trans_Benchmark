@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+logs/
+results/
+tmp/
+_vendor/
+translation_test_llm_report_*.xlsx
+translation_test_llm_results_*.json
+llm_metric_evaluations_*.jsonl
+llm_metric_judgement_*.xlsx
+llm_metric_judgement_*.json
+~$*
+.DS_Store
