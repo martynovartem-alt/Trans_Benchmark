@@ -539,7 +539,7 @@ def _metric_access_mode() -> str:
     """Judge/metric-stage provider. METRIC_ACCESS_MODE lets the final evaluation
     use a different provider than the translation stage (e.g. local translations
     judged by the DeepSeek API)."""
-    mode = (os.getenv("METRIC_ACCESS_MODE") or os.getenv("API_ACCESS_MODE", "sandbox")).strip().lower()
+    mode = (os.getenv("METRIC_ACCESS_MODE") or os.getenv("API_ACCESS_MODE", "oauth")).strip().lower()
     if mode not in {"sandbox", "oauth", "local", "deepseek"}:
         raise ValueError(
             "METRIC_ACCESS_MODE/API_ACCESS_MODE must be 'sandbox', 'oauth', 'local', or 'deepseek'."

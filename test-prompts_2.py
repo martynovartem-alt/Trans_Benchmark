@@ -158,7 +158,7 @@ def normalize_sandbox_token(value: str) -> str:
     return token
 
 
-API_ACCESS_MODE = os.getenv("API_ACCESS_MODE", "sandbox").strip().lower()
+API_ACCESS_MODE = os.getenv("API_ACCESS_MODE", "oauth").strip().lower()
 if API_ACCESS_MODE not in {"sandbox", "oauth", "local"}:
     raise ValueError("API_ACCESS_MODE must be 'sandbox', 'oauth', or 'local'.")
 

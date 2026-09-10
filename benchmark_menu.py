@@ -78,7 +78,7 @@ def count_rows(path: str):
 
 
 def access_mode_of(env: dict) -> str:
-    return (env.get("API_ACCESS_MODE", "local") or "local").strip().lower()
+    return (env.get("API_ACCESS_MODE", "oauth") or "oauth").strip().lower()
 
 
 def endpoint_of(env: dict, access_mode: str) -> str:
